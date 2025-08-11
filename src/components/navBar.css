@@ -1,0 +1,20 @@
+.navbar {
+  background-color: #333;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  ul {
+    display: flex;
+    margin: 0;
+    gap: 15px;
+    list-style: none;
+    li {
+      cursor: pointer;
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}
